@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>은아하다 EUNA HADA | 창원 가음동 왁싱 · 노글루펌 · 패디플래닝</title>
+<meta name="description" content="경남 창원시 성산구 가음정로23번길 10-36 중온빌딩 202호, 창원 가음동 왁싱&amp;브로우 은아하다. 남녀 왁싱 · 노글루펌 · 브로우 · 패디플래닝, 프라이빗 &amp; 샤워룸." />
+<meta name="theme-color" content="#FFF1E2" />
+<link rel="canonical" href="https://euna-hada-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="은아하다" />
+<meta property="og:title" content="은아하다 EUNA HADA · 창원 가음동 왁싱" />
+<meta property="og:description" content="은은하게 아름다워지는 순간, 은아하다" />
+<meta property="og:url" content="https://euna-hada-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://euna-hada-sample.lgt3232.workers.dev/og-eh.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "은아하다",
+  "alternateName": "EUNA HADA",
+  "url": "https://euna-hada-sample.lgt3232.workers.dev/",
+  "image": "https://euna-hada-sample.lgt3232.workers.dev/og-eh.jpg",
+  "telephone": "+82-507-1363-7924",
+  "priceRange": "5,000원 - 130,000원",
+  "address": { "@type": "PostalAddress", "streetAddress": "가음정로23번길 10-36 중온빌딩 202호", "addressLocality": "창원시 성산구", "addressRegion": "경상남도", "addressCountry": "KR" },
+  "sameAs": ["https://www.instagram.com/euna_hada_official", "https://blog.naver.com/uouzzeun"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="eh-pretendard-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"EH Display"; font-style:normal; font-weight:300 600; font-display:swap; src:url("eh-outfit-v01.woff2") format("woff2"); }
+@font-face{ font-family:"EH Sans"; font-style:normal; font-weight:300 800; font-display:swap; src:url("eh-pretendard-v01.woff2") format("woff2"); }
+
+/* 은아하다 · "Q&A Notebook" — 사장님 피드(스프링 노트 카드 · 피치 바탕 · 주황 강조)와 소개글의 질문 4개를 뼈대로 · 깔끔하게(사장님 요청) */
+:root{
+  --white:#FFFFFF;
+  --peach:#FFF1E2;      /* 피드 카드 바탕 계열 · 히어로 · 띠 */
+  --ink:#2A2623;
+  --soft:#625953;       /* 흰 6.9 · 피치 6.2 */
+  --line:#EADFD3;
+  --orange:#E8701E;     /* 형광펜 · 번호 · 스프링(면 · 선만 · 글자색 X) */
+  --mark:rgba(232,112,30,.26);
+  --display:"EH Display", "EH Sans", system-ui, sans-serif;
+  --sans:"EH Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,64px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--white); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.8; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+figure{ margin:0; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1160px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+.mk{ background:linear-gradient(transparent 58%, var(--mark) 58%); }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1.5px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:700; transition:background .25s ease, color .25s ease; }
+.btn.fill{ background:var(--ink); color:#fff; }
+.btn.line{ background:var(--white); color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.fill:hover{ background:var(--white); color:var(--ink); } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--white); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ font-family:var(--display); font-weight:600; font-size:1.12rem; letter-spacing:.12em; white-space:nowrap; line-height:1; }
+.logo small{ font-family:var(--sans); font-weight:600; font-size:.78rem; letter-spacing:0; color:var(--soft); margin-left:8px; }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
+.nav a:not(.btn){ font-family:var(--display); font-weight:500; font-size:.98rem; white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ box-shadow:inset 0 -3px 0 var(--mark); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--display); font-weight:500; font-size:.98rem; }
+
+/* 스프링 노트 */
+.book{ position:relative; background:var(--white); border:1.5px solid var(--ink); border-radius:var(--r); box-shadow:6px 6px 0 var(--ink); padding:clamp(34px,4.6vw,48px) clamp(22px,3.6vw,40px) clamp(26px,3.6vw,36px); }
+.book::before{ content:""; position:absolute; left:18px; right:18px; top:-12px; height:24px; background:radial-gradient(circle at 50% 70%, var(--white) 0 4px, transparent 4.5px) 0 0/22px 24px repeat-x, repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 22px) 10px 0/100% 16px no-repeat; }
+
+/* 히어로 */
+.hero{ background:var(--peach); }
+.hero .grid{ display:grid; gap:44px; align-items:center; padding-top:clamp(48px,7vw,96px); padding-bottom:clamp(60px,8vw,104px); }
+.eyebrow{ font-family:var(--display); font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
+.hero h1{ margin-top:12px; font-family:var(--display); font-weight:500; font-size:clamp(2.7rem,8.6vw,5.2rem); line-height:1; letter-spacing:.06em; }
+.hero h1 small{ display:block; margin-top:14px; font-family:var(--sans); font-size:max(.24em,.95rem); font-weight:700; letter-spacing:0; }
+.hero .slogan{ margin-top:26px; font-size:clamp(1.35rem,3.4vw,1.9rem); font-weight:800; line-height:1.45; letter-spacing:-.03em; text-wrap:balance; }
+.hero .sub{ margin-top:12px; color:var(--soft); font-weight:500; }
+.hero .btns{ margin-top:28px; }
+.hero .photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.hero .photo{ padding:16px; }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(88px,11vw,136px) 0 0; }
+.band{ background:var(--peach); padding-bottom:clamp(88px,11vw,136px); margin-top:clamp(88px,11vw,136px); }
+.head{ display:grid; gap:12px; margin-bottom:clamp(32px,4.5vw,56px); }
+.head .no{ font-family:var(--display); font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--display); font-weight:500; font-size:clamp(2.3rem,6vw,3.8rem); line-height:1.05; letter-spacing:-.01em; }
+.head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
+
+/* 소개 */
+.intro{ display:grid; gap:28px; align-items:center; }
+.intro .say{ font-size:clamp(1.2rem,2.8vw,1.55rem); font-weight:700; line-height:1.6; letter-spacing:-.025em; text-wrap:balance; }
+.chips{ list-style:none; margin:22px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.chips li{ padding:6px 14px; border:1.5px solid var(--ink); border-radius:var(--r); font-weight:700; font-size:.92rem; }
+.room{ margin-top:22px; font-weight:600; }
+.intro .photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+
+/* Q&A */
+.qna{ list-style:none; margin:0; padding:0; display:grid; gap:44px 28px; }
+.qna li{ margin:0; }
+.qna .num{ display:inline-block; font-family:var(--display); font-weight:600; font-size:.9rem; letter-spacing:.1em; padding:2px 10px; background:var(--orange); color:var(--ink); border-radius:var(--r); }
+.qna h3{ margin-top:14px; font-size:clamp(1.2rem,2.6vw,1.45rem); font-weight:800; line-height:1.45; letter-spacing:-.03em; text-wrap:balance; }
+.qna .lead{ margin-top:14px; font-weight:700; text-wrap:balance; }
+.qna .body{ margin-top:10px; color:var(--soft); text-wrap:pretty; }
+
+/* 메뉴 */
+.menu{ display:grid; gap:clamp(32px,4vw,48px); }
+.menu h3{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1.5px solid var(--ink); font-family:var(--display); font-weight:500; font-size:1.5rem; line-height:1.15; }
+.menu h3 small{ font-family:var(--sans); font-size:.82rem; font-weight:700; color:var(--soft); }
+.menu h3.next{ margin-top:clamp(32px,4vw,44px); }
+.plist{ margin:0; }
+.plist .row{ display:flex; align-items:baseline; gap:10px; padding:11px 0; border-bottom:1px solid var(--line); }
+.plist dt{ order:1; font-weight:600; }
+.plist .row::after{ content:""; order:2; flex:1; border-bottom:1px dotted var(--line); transform:translateY(-4px); }
+.plist dd{ order:3; margin:0; font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.plist dd small{ font-size:.78rem; font-weight:500; color:var(--soft); margin-left:2px; }
+.plist .row.two dd + dd{ margin-left:12px; }
+.pnote{ margin-top:14px; font-size:.92rem; color:var(--soft); }
+.pnote b{ color:var(--ink); font-weight:700; }
+
+/* 오시는 길 */
+.visit{ display:grid; gap:32px; align-items:start; }
+.info{ margin:0; border-top:1.5px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:76px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--display); font-weight:600; font-size:.86rem; letter-spacing:.08em; text-transform:uppercase; }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:3px; font-size:.9rem; color:var(--soft); }
+.mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--white); border-radius:var(--r); }
+
+/* 마지막 */
+.close{ text-align:center; }
+.close .say{ font-size:clamp(1.3rem,3.4vw,1.9rem); font-weight:800; line-height:1.5; letter-spacing:-.03em; text-wrap:balance; }
+.close .btns{ justify-content:center; margin-top:26px; }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--line); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:6px; }
+.foot .logo{ color:var(--ink); margin-bottom:8px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:700; border-left:1px solid #48413C; }
+.quick a:first-child{ border-left:0; }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(24px); transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1); transition-delay:var(--d,0s); }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; transition:none; } }
+
+@media (min-width:700px){
+  .qna{ grid-template-columns:1fr 1fr; }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:1.15fr .85fr; gap:clamp(48px,6vw,96px); }
+  .intro{ grid-template-columns:1.2fr .8fr; gap:clamp(48px,6vw,96px); }
+  .menu{ grid-template-columns:1fr 1fr; column-gap:clamp(40px,5vw,72px); }
+  .visit{ grid-template-columns:1fr 1fr; gap:clamp(48px,6vw,96px); }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:399.98px){ .site-head .logo small{ display:none; } .snav{ gap:14px; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 5h16v11H9l-5 4z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="EUNA HADA 은아하다 처음으로">EUNA HADA<small>은아하다</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#about">About</a><a href="#qna">Q&amp;A</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+      <a class="btn fill" href="https://booking.naver.com/booking/13/bizes/478496/items/3809628" target="_blank" rel="noopener">네이버 예약</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#about">About</a><a href="#qna">Q&amp;A</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap grid">
+      <div class="reveal">
+        <p class="eyebrow">Changwon · Waxing &amp; brow</p>
+        <h1 id="hero-h">EUNA HADA<small>은아하다</small></h1>
+        <p class="slogan"><span class="mk">은은하게</span> 아름다워지는 순간, <span class="nw">은아하다</span></p>
+        <p class="sub">안녕하세요! 창원 가음동 왁싱&amp;브로우 <span class="nw">은아하다입니다.</span></p>
+        <div class="btns">
+          <a class="btn fill" href="https://booking.naver.com/booking/13/bizes/478496/items/3809628" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+          <a class="btn line" href="https://talk.naver.com/ct/w47w5a" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-talk"/></svg>네이버 톡톡</a>
+        </div>
+      </div>
+      <figure class="book photo reveal">
+        <img src="eh-hero.webp" alt="손목에 투명한 클리어 왁스를 펴 바르는 모습" width="800" height="1000" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">01 · About</p>
+        <h2 id="about-h">For every day</h2>
+        <p>은아하다 - 아름다운 매일을 위한 공간</p>
+      </div>
+      <div class="intro">
+        <div class="reveal">
+          <p class="say">은아하다는 단순 제모의 왁싱이 아니라 피부 상태와 <span class="mk">개인별 맞춤 디자인</span>을 고려한 시술을 제공합니다.</p>
+          <ul class="chips" aria-label="시술">
+            <li>왁싱</li><li>노글루펌</li><li>브로우씽</li><li>패디플래닝</li>
+          </ul>
+          <p class="room">남녀 모두 편안하게 받을 수 있는 프라이빗 &amp; 샤워룸</p>
+        </div>
+        <figure class="photo reveal">
+          <img loading="lazy" src="eh-leg.webp" alt="다리에 클리어 왁스를 바르고 떼어내는 모습" width="800" height="1000" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="qna" aria-labelledby="qna-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">02 · Q&amp;A</p>
+        <h2 id="qna-h">Ask us first</h2>
+        <p>왁싱을 고민하시는 분들이 가장 많이 하시는 질문입니다.</p>
+      </div>
+      <ol class="qna">
+        <li class="book reveal">
+          <span class="num">Q1</span>
+          <h3>왁싱이 처음인데 어디서 받아야 할까요?</h3>
+          <p class="lead">충분한 상담과 디자인에 대한 이해로 <span class="mk">개인별 맞춤 시술</span>을 제공합니다.</p>
+          <p class="body">전문가의 꼼꼼한 시술, 왁싱이 처음이신 분들도 부담 없이 방문하실 수 있도록 편안한 상담과 세심한 시술을 통해 안정적인 관리 경험을 제공하는 것이 저희의 목표입니다.</p>
+        </li>
+        <li class="book reveal">
+          <span class="num">Q2</span>
+          <h3>브라질리언왁싱 많이 아플까요?</h3>
+          <p class="lead">시술 방법과 숙련도에 따라 체감 통증은 크게 달라질 수 있습니다.</p>
+          <p class="body">은아하다는 모발의 굵기와 성장 방향을 고려한 섬세한 시술 방식으로 불필요한 자극을 줄이고 편안한 관리가 될 수 있도록 진행합니다.</p>
+        </li>
+        <li class="book reveal">
+          <span class="num">Q3</span>
+          <h3>왁싱 후 피부 자극은 괜찮을까요?</h3>
+          <p class="lead">시술 후 즉각 <span class="mk">진정케어와 홈케어</span> 꿀팁을 드립니다.</p>
+          <p class="body">은아하다는 피부 상태를 고려한 시술과 함께 시술 후 진정 관리와 홈케어 방법까지 안내해드립니다.</p>
+        </li>
+        <li class="book reveal">
+          <span class="num">Q4</span>
+          <h3>위생적인 관리가 이루어질까요?</h3>
+          <p class="lead">왁싱은 피부에 직접 닿는 시술이기 때문에 위생 관리가 매우 중요한 요소입니다.</p>
+          <p class="body">은아하다는 청결한 시술 환경과 프라이빗한 공간에서 관리가 이루어지며 남녀 고객님 모두 편안하게 시술을 받을 수 있도록 준비되어 있습니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">03 · Menu</p>
+        <h2 id="menu-h">Price list</h2>
+      </div>
+      <div class="menu">
+        <div class="reveal">
+          <h3>Face &amp; brow <small>얼굴 · 눈썹</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>수분 클리닉 노글루펌</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>브로우리프트펌</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>디자인눈썹 왁싱+케어</dt><dd>35,000<small>원</small></dd></div>
+            <div class="row"><dt>깔끔 헤어라인+이마왁싱</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>인중왁싱 (여)</dt><dd>20,000<small>원</small></dd></div>
+            <div class="row"><dt>양 볼 왁싱</dt><dd>20,000<small>원</small></dd></div>
+            <div class="row"><dt>구렛나루왁싱</dt><dd>20,000<small>원</small></dd></div>
+            <div class="row"><dt>물광풀페이스왁싱</dt><dd>100,000<small>원</small></dd></div>
+            <div class="row"><dt>턱수염왁싱</dt><dd>90,000<small>원</small></dd></div>
+          </dl>
+          <h3 class="next">Special <small>임산부 · 발 관리</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>임산부왁싱</dt><dd>70,000<small>원</small></dd></div>
+            <div class="row"><dt>패디플래닝 <span class="nw">(발각질·굳은살 제거)</span></dt><dd>70,000<small>원</small></dd></div>
+          </dl>
+        </div>
+        <div class="reveal">
+          <h3>Body <small>바디</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>겨드랑이왁싱 (여)</dt><dd>20,000<small>원</small></dd></div>
+            <div class="row"><dt>겨드랑이왁싱 (남)</dt><dd>30,000<small>원</small></dd></div>
+            <div class="row"><dt>팔하프왁싱 (여)</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>팔전체왁싱 (여)</dt><dd>70,000<small>원</small></dd></div>
+            <div class="row"><dt>팔하프왁싱 (남)</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>팔전체왁싱 (남)</dt><dd>80,000<small>원</small></dd></div>
+            <div class="row"><dt>다리하프왁싱 (여)</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>다리전체왁싱 (여)</dt><dd>80,000<small>원</small></dd></div>
+            <div class="row"><dt>다리하프왁싱 (남)</dt><dd>75,000<small>원</small></dd></div>
+            <div class="row"><dt>다리전체왁싱 (남)</dt><dd>110,000<small>원</small></dd></div>
+            <div class="row"><dt>팔+다리 패키지</dt><dd>130,000<small>원</small></dd></div>
+            <div class="row"><dt>배전체왁싱</dt><dd>30,000<small>원</small></dd></div>
+            <div class="row"><dt>등왁싱</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>가슴왁싱 (남)</dt><dd>30,000<small>원</small></dd></div>
+            <div class="row"><dt>뒷목왁싱 (목등포함)</dt><dd>40,000<small>원</small></dd></div>
+            <div class="row"><dt>손왁싱</dt><dd>5,000<small>원</small></dd></div>
+            <div class="row"><dt>발왁싱</dt><dd>5,000<small>원</small></dd></div>
+          </dl>
+          <p class="pnote"><b>모든 시술 인그로운 케어 포함</b></p>
+          <p class="pnote">브라질리언 왁싱은 예약 · 문의 때 안내드려요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">04 · Visit</p>
+        <h2 id="visit-h">Find us</h2>
+        <p>편안한 공간에서 섬세한 관리를 제공합니다.</p>
+      </div>
+      <div class="visit">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>경남 창원시 성산구 가음정로23번길 10-36 <span class="nw">중온빌딩 202호</span><small>*중온빌딩 건물 1층에는 텐퍼센트 커피(창원가음점), 옆 건물에는 박종진 베이커리가 있습니다.</small></dd></div>
+            <div class="row"><dt>Walk</dt><dd>창원 장미공원 기준: 가음정 푸르지오 아파트 방향으로 <span class="nw">약 10분</span><small>창원 LG사원아파트 기준: 도보 약 10분 소요</small></dd></div>
+            <div class="row"><dt>Car</dt><dd>내비게이션에 '창원시 성산구 가음동 7-1' 혹은 '중온빌딩' 검색<small>*지하주차장 무료 이용 가능, 건물 뒤편 갓길 주차 가능</small></dd></div>
+            <div class="row"><dt>Bus</dt><dd>'가음정본동' 정류장 하차: 도보 <span class="nw">약 5분</span><small>'소라아파트' 정류장 하차: 도보 약 7분</small><small>'창원 장미공원' 정류장 하차: 도보 약 9분</small></dd></div>
+            <div class="row"><dt>Call</dt><dd><a href="tel:050713637924">0507-1363-7924</a></dd></div>
+          </dl>
+          <div class="btns" style="margin-top:22px">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1751316090" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="https://pf.kakao.com/_GsxblK" target="_blank" rel="noopener">카카오 예약</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EC%84%B1%EC%82%B0%EA%B5%AC%20%EA%B0%80%EC%9D%8C%EC%A0%95%EB%A1%9C23%EB%B2%88%EA%B8%B8%2010-36&amp;z=17&amp;output=embed" title="은아하다 위치 지도 · 경남 창원시 성산구 가음정로23번길 10-36" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="마무리">
+    <div class="wrap close reveal">
+      <p class="say">은은하지만 분명한 변화를 만드는 공간, <span class="nw">은아하다에서</span> 매일 <span class="mk">아름다워지세요!</span></p>
+      <div class="btns">
+        <a class="btn fill" href="https://booking.naver.com/booking/13/bizes/478496/items/3809628" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+        <a class="btn line" href="https://talk.naver.com/ct/w47w5a" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-talk"/></svg>네이버 톡톡</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">EUNA HADA</p>
+    <p><span class="nw">은아하다</span>&nbsp;· 경남 창원시 성산구 가음정로23번길 10-36 <span class="nw">중온빌딩 202호</span>&nbsp;· <span class="nw"><a href="tel:050713637924">0507-1363-7924</a></span></p>
+    <p><span class="nw"><a href="https://blog.naver.com/uouzzeun" target="_blank" rel="noopener">블로그</a></span>&nbsp;· <span class="nw"><a href="https://www.instagram.com/euna_hada_official" target="_blank" rel="noopener">@euna_hada_official</a></span>&nbsp;· <span class="nw"><a href="https://m.youtube.com/@%EC%9D%80%EC%95%84%ED%95%98%EB%8B%A4" target="_blank" rel="noopener">유튜브</a></span></p>
+    <p>© 은아하다</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://booking.naver.com/booking/13/bizes/478496/items/3809628" target="_blank" rel="noopener">네이버 예약</a>
+  <a href="https://talk.naver.com/ct/w47w5a" target="_blank" rel="noopener">톡톡</a>
+  <a href="https://map.naver.com/p/entry/place/1751316090" target="_blank" rel="noopener">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 · 안전망은 화면에 들어온 것만(숨긴 탭 · IO 없음이면 전부) · 스크롤로 지나친 것 켜기 · 다 켜지면 감시 해제 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 2400);
+  var tk=false;
+  function onScroll(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; var left=0; items.forEach(function(el){ if(el.classList.contains('is-in')) return; if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } }); if(!left){ window.removeEventListener('scroll',onScroll); } }); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  [].slice.call(document.querySelectorAll('.qna')).forEach(function(g){
+    [].slice.call(g.querySelectorAll('.reveal')).forEach(function(el,i){ el.style.setProperty('--d', (i%2)*0.12+'s'); });
+  });
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
