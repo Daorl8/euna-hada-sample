@@ -12,12 +12,12 @@
 <meta property="og:title" content="은아하다 EUNA HADA · 창원 가음동 왁싱" />
 <meta property="og:description" content="은은하게 아름다워지는 순간, 은아하다" />
 <meta property="og:url" content="https://euna-hada-sample.lgt3232.workers.dev/" />
-<meta property="og:image" content="https://euna-hada-sample.lgt3232.workers.dev/og-eh.jpg" />
+<meta property="og:image" content="https://euna-hada-sample.lgt3232.workers.dev/og-eh-v02.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="favicon.png" type="image/png" />
+<link rel="icon" href="favicon-v02.png" type="image/png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,7 +25,7 @@
   "name": "은아하다",
   "alternateName": "EUNA HADA",
   "url": "https://euna-hada-sample.lgt3232.workers.dev/",
-  "image": "https://euna-hada-sample.lgt3232.workers.dev/og-eh.jpg",
+  "image": "https://euna-hada-sample.lgt3232.workers.dev/og-eh-v02.jpg",
   "telephone": "+82-507-1363-7924",
   "priceRange": "5,000원 - 130,000원",
   "address": { "@type": "PostalAddress", "streetAddress": "가음정로23번길 10-36 중온빌딩 202호", "addressLocality": "창원시 성산구", "addressRegion": "경상남도", "addressCountry": "KR" },
@@ -35,7 +35,8 @@
 <link rel="preload" as="font" type="font/woff2" href="eh-pretendard-v01.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
-@font-face{ font-family:"EH Display"; font-style:normal; font-weight:300 600; font-display:swap; src:url("eh-outfit-v01.woff2") format("woff2"); }
+@font-face{ font-family:"EH Display"; font-style:normal; font-weight:300 600; font-display:swap; src:url("eh-cormorant-v01.woff2") format("woff2"); }
+@font-face{ font-family:"EH Display"; font-style:italic; font-weight:400; font-display:swap; src:url("eh-cormorant-italic-v01.woff2") format("woff2"); }
 @font-face{ font-family:"EH Sans"; font-style:normal; font-weight:300 800; font-display:swap; src:url("eh-pretendard-v01.woff2") format("woff2"); }
 
 /* 은아하다 · "Q&A Notebook" — 사장님 피드(스프링 노트 카드 · 피치 바탕 · 주황 강조)와 소개글의 질문 4개를 뼈대로 · 깔끔하게(사장님 요청) */
@@ -79,15 +80,15 @@ section[id]{ scroll-margin-top:112px; }
 /* 헤더 */
 .site-head{ position:sticky; top:0; z-index:50; background:var(--white); border-bottom:1px solid var(--line); }
 .site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
-.logo{ font-family:var(--display); font-weight:600; font-size:1.12rem; letter-spacing:.12em; white-space:nowrap; line-height:1; }
+.logo{ font-family:var(--display); font-weight:500; font-size:1.3rem; letter-spacing:.16em; white-space:nowrap; line-height:1; }
 .logo small{ font-family:var(--sans); font-weight:600; font-size:.78rem; letter-spacing:0; color:var(--soft); margin-left:8px; }
 .nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
-.nav a:not(.btn){ font-family:var(--display); font-weight:500; font-size:.98rem; white-space:nowrap; }
+.nav a:not(.btn){ font-family:var(--display); font-style:italic; font-weight:400; font-size:1.12rem; white-space:nowrap; }
 @media (hover:hover){ .nav a:not(.btn):hover{ box-shadow:inset 0 -3px 0 var(--mark); } }
 .nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
 .snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
 .snav::-webkit-scrollbar{ display:none; }
-.snav a{ flex:none; font-family:var(--display); font-weight:500; font-size:.98rem; }
+.snav a{ flex:none; font-family:var(--display); font-style:italic; font-weight:400; font-size:1.1rem; }
 
 /* 스프링 노트 */
 .book{ position:relative; background:var(--white); border:1.5px solid var(--ink); border-radius:var(--r); box-shadow:6px 6px 0 var(--ink); padding:clamp(34px,4.6vw,48px) clamp(22px,3.6vw,40px) clamp(26px,3.6vw,36px); }
@@ -96,8 +97,8 @@ section[id]{ scroll-margin-top:112px; }
 /* 히어로 */
 .hero{ background:var(--peach); }
 .hero .grid{ display:grid; gap:44px; align-items:center; padding-top:clamp(48px,7vw,96px); padding-bottom:clamp(60px,8vw,104px); }
-.eyebrow{ font-family:var(--display); font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
-.hero h1{ margin-top:12px; font-family:var(--display); font-weight:500; font-size:clamp(2.7rem,8.6vw,5.2rem); line-height:1; letter-spacing:.06em; }
+.eyebrow{ font-family:var(--display); font-size:1rem; font-weight:600; letter-spacing:.16em; font-variant-numeric:lining-nums; text-transform:uppercase; color:var(--soft); }
+.hero h1{ margin-top:12px; font-family:var(--display); font-weight:300; font-size:clamp(3rem,9.6vw,5.8rem); line-height:1; letter-spacing:.08em; }
 .hero h1 small{ display:block; margin-top:14px; font-family:var(--sans); font-size:max(.24em,.95rem); font-weight:700; letter-spacing:0; }
 .hero .slogan{ margin-top:26px; font-size:clamp(1.35rem,3.4vw,1.9rem); font-weight:800; line-height:1.45; letter-spacing:-.03em; text-wrap:balance; }
 .hero .sub{ margin-top:12px; color:var(--soft); font-weight:500; }
@@ -109,8 +110,9 @@ section[id]{ scroll-margin-top:112px; }
 .sec{ padding:clamp(88px,11vw,136px) 0 0; }
 .band{ background:var(--peach); padding-bottom:clamp(88px,11vw,136px); margin-top:clamp(88px,11vw,136px); }
 .head{ display:grid; gap:12px; margin-bottom:clamp(32px,4.5vw,56px); }
-.head .no{ font-family:var(--display); font-size:.82rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
-.head h2{ font-family:var(--display); font-weight:500; font-size:clamp(2.3rem,6vw,3.8rem); line-height:1.05; letter-spacing:-.01em; }
+.head .no{ font-family:var(--display); font-size:1rem; font-weight:600; letter-spacing:.16em; font-variant-numeric:lining-nums; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--display); font-weight:300; font-size:clamp(2.6rem,6.6vw,4.2rem); line-height:1.05; letter-spacing:0; }
+.head h2 i{ font-style:italic; font-weight:400; }
 .head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
 
 /* 소개 */
@@ -124,14 +126,14 @@ section[id]{ scroll-margin-top:112px; }
 /* Q&A */
 .qna{ list-style:none; margin:0; padding:0; display:grid; gap:44px 28px; }
 .qna li{ margin:0; }
-.qna .num{ display:inline-block; font-family:var(--display); font-weight:600; font-size:.9rem; letter-spacing:.1em; padding:2px 10px; background:var(--orange); color:var(--ink); border-radius:var(--r); }
+.qna .num{ display:inline-block; font-family:var(--display); font-style:italic; font-weight:400; font-size:1.2rem; letter-spacing:.04em; font-variant-numeric:lining-nums; padding:2px 10px; background:var(--orange); color:var(--ink); border-radius:var(--r); }
 .qna h3{ margin-top:14px; font-size:clamp(1.2rem,2.6vw,1.45rem); font-weight:800; line-height:1.45; letter-spacing:-.03em; text-wrap:balance; }
 .qna .lead{ margin-top:14px; font-weight:700; text-wrap:balance; }
 .qna .body{ margin-top:10px; color:var(--soft); text-wrap:pretty; }
 
 /* 메뉴 */
 .menu{ display:grid; gap:clamp(32px,4vw,48px); }
-.menu h3{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1.5px solid var(--ink); font-family:var(--display); font-weight:500; font-size:1.5rem; line-height:1.15; }
+.menu h3{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:10px; border-bottom:1.5px solid var(--ink); font-family:var(--display); font-weight:400; font-size:1.7rem; line-height:1.15; }
 .menu h3 small{ font-family:var(--sans); font-size:.82rem; font-weight:700; color:var(--soft); }
 .menu h3.next{ margin-top:clamp(32px,4vw,44px); }
 .plist{ margin:0; }
@@ -148,7 +150,7 @@ section[id]{ scroll-margin-top:112px; }
 .visit{ display:grid; gap:32px; align-items:start; }
 .info{ margin:0; border-top:1.5px solid var(--ink); }
 .info .row{ display:grid; grid-template-columns:76px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:baseline; }
-.info dt{ font-family:var(--display); font-weight:600; font-size:.86rem; letter-spacing:.08em; text-transform:uppercase; }
+.info dt{ font-family:var(--display); font-style:italic; font-weight:400; font-size:1.1rem; }
 .info dd{ margin:0; text-wrap:balance; }
 .info dd small{ display:block; margin-top:3px; font-size:.9rem; color:var(--soft); }
 .mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--white); border-radius:var(--r); }
@@ -190,7 +192,7 @@ section[id]{ scroll-margin-top:112px; }
   .quick{ display:none; }
 }
 @media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
-@media (max-width:399.98px){ .site-head .logo small{ display:none; } .snav{ gap:14px; } }
+@media (max-width:399.98px){ .eyebrow{ letter-spacing:.08em; } .site-head .logo small{ display:none; } .snav{ gap:14px; } }
 </style>
 </head>
 <body>
@@ -235,7 +237,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">01 · About</p>
-        <h2 id="about-h">For every day</h2>
+        <h2 id="about-h">For <i>every day</i></h2>
         <p>은아하다 - 아름다운 매일을 위한 공간</p>
       </div>
       <div class="intro">
@@ -257,7 +259,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">02 · Q&amp;A</p>
-        <h2 id="qna-h">Ask us first</h2>
+        <h2 id="qna-h">Ask <i>us first</i></h2>
         <p>왁싱을 고민하시는 분들이 가장 많이 하시는 질문입니다.</p>
       </div>
       <ol class="qna">
@@ -293,7 +295,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">03 · Menu</p>
-        <h2 id="menu-h">Price list</h2>
+        <h2 id="menu-h">Price <i>list</i></h2>
       </div>
       <div class="menu">
         <div class="reveal">
@@ -347,7 +349,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">04 · Visit</p>
-        <h2 id="visit-h">Find us</h2>
+        <h2 id="visit-h">Find <i>us</i></h2>
         <p>편안한 공간에서 섬세한 관리를 제공합니다.</p>
       </div>
       <div class="visit">
