@@ -41,7 +41,7 @@
 @font-face{ font-family:"EH Display"; font-style:italic; font-weight:500 800; font-display:swap; src:url("eh-playfair-italic-v01.woff2") format("woff2"); }
 @font-face{ font-family:"EH Sans"; font-style:normal; font-weight:300 600; font-display:swap; src:url("eh-pretendard-v05.woff2") format("woff2"); }
 
-/* 은아하다 · "Ivory Silk" (v0.3) — 스탠다드형 홈페이지 구조 + 사장님 링크 모음의 디자인 · 색감(아이보리 실크 바탕 · 버터 크림 알약 · 흰 반투명 둥근 카드) · 다올 결정 */
+/* 은아하다 · "Ivory Silk" (v0.3) — 스탠다드형 홈페이지 구조 + 사장님 링크 모음의 디자인 · 색감(아이보리 실크 바탕 · 버터 크림 알약 · 흰 반투명 직각 카드(v0.3.2부터 모서리 0)) · 다올 결정 */
 :root{
   --ivory:#F5F0E8;
   --silk1:#FBF8F3;
@@ -120,7 +120,7 @@ section[id]{ scroll-margin-top:112px; }
 /* 섹션 머리 */
 .sec{ padding:clamp(88px,11vw,136px) 0; }
 .head{ display:grid; gap:8px; margin-bottom:clamp(30px,4.5vw,52px); }
-.head .no{ font-family:var(--display); font-style:italic; font-size:1rem; font-weight:500; color:var(--soft); }
+.head .no{ font-family:var(--display); font-style:italic; font-size:1rem; font-weight:500; color:var(--soft); font-variant-numeric:lining-nums; }
 .head h2{ font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(2.4rem,6vw,3.8rem); line-height:1.05; letter-spacing:-.01em; }
 .head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
 
