@@ -12,7 +12,7 @@
 <meta property="og:title" content="은아하다 EUNA HADA · 창원 가음동 왁싱" />
 <meta property="og:description" content="은은하게 아름다워지는 순간, 은아하다" />
 <meta property="og:url" content="https://euna-hada-sample.lgt3232.workers.dev/" />
-<meta property="og:image" content="https://euna-hada-sample.lgt3232.workers.dev/og-eh-v06.jpg" />
+<meta property="og:image" content="https://euna-hada-sample.lgt3232.workers.dev/og-eh-v07.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="ko_KR" />
@@ -25,7 +25,7 @@
   "name": "은아하다",
   "alternateName": "EUNA HADA",
   "url": "https://euna-hada-sample.lgt3232.workers.dev/",
-  "image": "https://euna-hada-sample.lgt3232.workers.dev/og-eh-v06.jpg",
+  "image": "https://euna-hada-sample.lgt3232.workers.dev/og-eh-v07.jpg",
   "telephone": "+82-507-1363-7924",
   "priceRange": "5,000원 - 130,000원",
   "address": { "@type": "PostalAddress", "streetAddress": "가음정로23번길 10-36 중온빌딩 202호", "addressLocality": "창원시 성산구", "addressRegion": "경상남도", "addressCountry": "KR" },
@@ -48,6 +48,7 @@
   --silk2:#E8DFD2;
   --cream:#FCEFC9;      /* 알약 버튼 · 번호 · 칩 */
   --cream-d:#F7E3A8;
+  --cream-line:#CDB06A; /* 크림 버튼 테두리(v0.3.3 · 바탕과 구분)*/
   --card:rgba(255,255,255,.7);
   --ink:#24201C;
   --soft:#5E564F;       /* 아이보리 6.6 · 크림 6.5 */
@@ -83,7 +84,8 @@ section[id]{ scroll-margin-top:112px; }
 
 /* 알약 버튼 */
 .pill{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:.8em 1.6em; border-radius:var(--pill); background:var(--cream); color:var(--ink); font-size:.98rem; font-weight:500; box-shadow:0 8px 20px -16px rgba(36,32,28,.5); transition:background .2s ease; }
-.pill.main{ background:var(--ink); color:#fff; }
+.pill{ border:1px solid var(--cream-line); }
+.pill.main{ background:var(--ink); border-color:var(--ink); color:#fff; }
 .pill svg{ width:17px; height:17px; flex:none; }
 @media (hover:hover){ .pill:hover{ background:var(--cream-d); } .pill.main:hover{ background:#3A342F; } }
 .pills{ display:flex; flex-wrap:wrap; gap:10px; }
@@ -366,7 +368,7 @@ section[id]{ scroll-margin-top:112px; }
           <dl class="info">
             <div class="row"><dt>Address</dt><dd>경남 창원시 성산구 가음정로23번길 10-36 <span class="nw">중온빌딩 202호</span><small>*중온빌딩 건물 1층에는 텐퍼센트 커피(창원가음점),</small><small>옆 건물에는 박종진 베이커리가 있습니다.</small></dd></div>
             <div class="row"><dt>Hours</dt><dd>매일 <span class="nw">10:00 - 21:00</span><small>공휴일도 정상영업이나 공휴일은 유동적이라 연락주세용</small></dd></div>
-            <div class="row"><dt>Walk</dt><dd>창원 장미공원 기준: 가음정 푸르지오 아파트 방향으로 <span class="nw">약 10분</span><small>창원 LG사원아파트 기준: 도보 약 10분 소요</small></dd></div>
+            <div class="row"><dt>Walk</dt><dd>창원 장미공원 기준: <span class="nw">가음정 푸르지오 아파트</span> 방향으로 <span class="nw">약 10분</span><small>창원 LG사원아파트 기준: 도보 약 10분 소요</small></dd></div>
             <div class="row"><dt>Car</dt><dd>내비게이션에 '창원시 성산구 가음동 7-1' 혹은 '중온빌딩' 검색<small>*지하주차장 무료 이용 가능, 건물 뒤편 갓길 주차 가능</small></dd></div>
             <div class="row"><dt>Bus</dt><dd>'가음정본동' 정류장 하차: 도보 <span class="nw">약 5분</span><small>'소라아파트' 정류장 하차: 도보 약 7분</small><small>'창원 장미공원' 정류장 하차: 도보 약 9분</small></dd></div>
             <div class="row"><dt>Call</dt><dd><a href="tel:050713637924">0507-1363-7924</a></dd></div>
