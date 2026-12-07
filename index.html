@@ -54,8 +54,8 @@
   --line:#E3D9CC;
   --display:"EH Display", "EH Sans", serif;
   --sans:"EH Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --pill:999px;         /* R-20 예외 · 다올 결정(링크 모음 디자인) */
-  --round:28px;
+  --pill:2px;           /* v0.3.1 다올 결정: 내부 요소 전부 각지게 */
+  --round:2px;
   --gut:clamp(20px,5vw,64px);
 }
 *,*::before,*::after{ box-sizing:border-box; }
@@ -112,19 +112,19 @@ section[id]{ scroll-margin-top:112px; }
 .hero .slogan{ margin-top:22px; font-size:clamp(1.25rem,3vw,1.65rem); font-weight:500; line-height:1.5; letter-spacing:-.02em; text-wrap:balance; }
 .hero .sub{ margin-top:10px; color:var(--soft); }
 .hero .pills{ margin-top:28px; }
-.hero .photo{ padding:12px; background:var(--card); border:1px solid rgba(255,255,255,.9); border-radius:calc(var(--round) + 12px); box-shadow:0 20px 40px -28px rgba(36,32,28,.55); }
+.hero .photo{ padding:12px; background:var(--card); border:1px solid rgba(255,255,255,.9); border-radius:var(--round); box-shadow:0 20px 40px -28px rgba(36,32,28,.55); }
 .hero .photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--round); }
 
 /* 섹션 머리 */
 .sec{ padding:clamp(88px,11vw,136px) 0; }
 .head{ display:grid; gap:8px; margin-bottom:clamp(30px,4.5vw,52px); }
-.head.center{ text-align:center; justify-items:center; }
 .head .no{ font-family:var(--display); font-style:italic; font-size:1rem; font-weight:500; color:var(--soft); }
 .head h2{ font-family:var(--display); font-style:italic; font-weight:700; font-size:clamp(2.4rem,6vw,3.8rem); line-height:1.05; letter-spacing:-.01em; }
 .head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
 
 /* 소개 */
-.intro{ display:grid; gap:24px; align-items:center; }
+.intro{ display:grid; gap:20px; align-items:stretch; }
+.intro .card{ display:flex; flex-direction:column; justify-content:center; }
 .intro .say{ font-size:clamp(1.15rem,2.6vw,1.4rem); font-weight:500; line-height:1.65; letter-spacing:-.02em; text-wrap:balance; }
 .chips{ list-style:none; margin:20px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
 .chips li{ padding:6px 15px; border-radius:var(--pill); background:var(--cream); font-size:.92rem; font-weight:500; }
@@ -140,7 +140,7 @@ section[id]{ scroll-margin-top:112px; }
 .qna .body{ margin-top:8px; color:var(--soft); text-wrap:pretty; }
 
 /* 메뉴 */
-.menu{ display:grid; gap:16px; align-items:start; }
+.menu{ display:grid; gap:16px; align-items:stretch; }
 .menu h3{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding-bottom:12px; font-family:var(--display); font-style:italic; font-weight:700; font-size:1.55rem; line-height:1.15; }
 .menu h3 small{ font-family:var(--sans); font-style:normal; font-size:.82rem; font-weight:500; color:var(--soft); }
 .menu h3.next{ margin-top:30px; }
@@ -154,7 +154,7 @@ section[id]{ scroll-margin-top:112px; }
 .pnote b{ color:var(--ink); font-weight:600; }
 
 /* 오시는 길 */
-.visit{ display:grid; gap:20px; align-items:start; }
+.visit{ display:grid; gap:20px; align-items:stretch; }
 .info{ margin:0; }
 .info .row{ display:grid; grid-template-columns:70px 1fr; gap:12px; padding:13px 0; border-top:1px solid var(--line); align-items:baseline; }
 .info .row:first-child{ border-top:0; padding-top:0; }
@@ -198,6 +198,7 @@ section[id]{ scroll-margin-top:112px; }
   .intro{ grid-template-columns:1.25fr .75fr; gap:20px; }
   .menu{ grid-template-columns:1fr 1fr; gap:20px; }
   .visit{ grid-template-columns:1fr 1fr; gap:20px; }
+  .visit .mapframe{ height:100%; aspect-ratio:auto; min-height:380px; }
   .foot{ padding-bottom:44px; }
   .quick{ display:none; }
 }
@@ -266,7 +267,7 @@ section[id]{ scroll-margin-top:112px; }
 
   <section class="sec silk" id="qna" aria-labelledby="qna-h">
     <div class="wrap">
-      <div class="head center reveal">
+      <div class="head reveal">
         <p class="no">02 · <span class="qa">Q&amp;A</span></p>
         <h2 id="qna-h">Ask us first</h2>
         <p>왁싱을 고민하시는 분들이 가장 많이 하시는 질문입니다.</p>
